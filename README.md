@@ -1,3 +1,26 @@
+## rviz_satellite (lyrical) - 4.4.1-1
+
+The packages in the `rviz_satellite` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --rosdistro lyrical rviz_satellite` on `Fri, 27 Nov 2026 10:40:02 -0000`
+
+The `rviz_satellite` package was released.
+
+Version of package(s) in repository `rviz_satellite`:
+
+- upstream repository: https://github.com/nobleo/rviz_satellite.git
+- release repository: https://github.com/ros2-gbp/rviz_satellite-release.git
+- rosdistro version: `4.4.0-1`
+- old version: `4.4.0-1`
+- new version: `4.4.1-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## rviz_satellite (rolling) - 4.4.1-1
 
 The packages in the `rviz_satellite` repository were released into the `rolling` distro by running `/usr/bin/bloom-release -r rolling rviz_satellite -y` on `Tue, 17 Nov 2026 13:49:27 -0000`
